@@ -442,6 +442,31 @@ export default function PortfolioPage() {
             <LiveWebsiteEmbed
               prevLabel={t.galleryPrev}
               nextLabel={t.galleryNext}
+              url="https://kasirapp-theta.vercel.app/login"
+              images={[
+                "/images/kasira1.webp",
+                "/images/kasira2.webp",
+                "/images/kasira3.webp",
+                "/images/kasira4.webp",
+                "/images/kasira5.webp",
+                "/images/kasira6.webp",
+                "/images/kasira7.webp",
+                "/images/kasira8.webp",
+                "/images/kasira9.webp",
+                "/images/kasira10.webp",
+                "/images/kasira11.webp",
+                "/images/kasira12.webp",
+              ]}
+              displayUrl="kasirapp-theta.vercel.app"
+              title="KASIRA — Point of Sale"
+              desc="Aplikasi kasir toko streetwear (Next.js + Postgres): scan barcode/QR lewat kamera, bayar tunai/QRIS/debit, cetak struk thermal 80mm, dashboard penjualan, stok dan label barcode, serta akses berbasis peran."
+              accentColor="#e8471c"
+              logoText="KASIRA"
+              delay={0}
+            />
+            <LiveWebsiteEmbed
+              prevLabel={t.galleryPrev}
+              nextLabel={t.galleryNext}
               url="https://simpap-xi.vercel.app/"
               images={["/images/simpap-dashboard.webp", "/images/simpap1.webp", "/images/simpap2.webp"]}
               displayUrl="simpap-xi.vercel.app"
@@ -449,7 +474,7 @@ export default function PortfolioPage() {
               desc="Sistem manajemen internal PT Pandawa Amerta Packindo, produsen kemasan plastik fleksibel, terintegrasi dengan Accurate, PAP AI Analisis, Altius, dan Fingerspot, dengan login aman berproteksi reCAPTCHA."
               accentColor="#0284c7"
               logoText="PAP"
-              delay={0}
+              delay={80}
             />
             <LiveWebsiteEmbed
               prevLabel={t.galleryPrev}
@@ -467,7 +492,7 @@ export default function PortfolioPage() {
               desc="Pencatatan meteran air dengan pengiriman tagihan otomatis dan notifikasi pengingat via WhatsApp API."
               accentColor="#0ea5e9"
               logoText="AIR"
-              delay={80}
+              delay={160}
             />
             <LiveWebsiteEmbed
               prevLabel={t.galleryPrev}
@@ -479,7 +504,7 @@ export default function PortfolioPage() {
               desc="Absensi karyawan PT Pandawa Amerta Packindo: check-in/check-out dengan verifikasi foto wajah, validasi radius lokasi kantor, dan akses berbasis peran."
               accentColor="#0e7490"
               logoText="ABSEN"
-              delay={160}
+              delay={0}
             />
             <LiveWebsiteEmbed
               prevLabel={t.galleryPrev}
@@ -491,7 +516,7 @@ export default function PortfolioPage() {
               desc="Website produsen kantong plastik HD & PP di Jabodetabek, dengan rak plastik interaktif yang bisa disentuh dan ditarik, katalog produk, dan alur pemesanan via WhatsApp."
               accentColor="#7c5cff"
               logoText="LIMA"
-              delay={0}
+              delay={80}
             />
             <LiveWebsiteEmbed
               prevLabel={t.galleryPrev}
@@ -503,7 +528,7 @@ export default function PortfolioPage() {
               desc="Aplikasi ruang pribadi untuk mengatur keuangan, ibadah, jadwal, pengingat, dan target impian (tabungan maupun pencapaian) dengan kartu bertema animasi."
               accentColor="#db2777"
               logoText="M"
-              delay={80}
+              delay={160}
             />
             <LiveWebsiteEmbed
               prevLabel={t.galleryPrev}
