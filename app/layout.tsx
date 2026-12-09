@@ -14,7 +14,7 @@ const courierPrime = Courier_Prime({ weight: ["400", "700"], subsets: ["latin"],
 const ibmPlexSans = IBM_Plex_Sans({ weight: ["300", "400", "500"], subsets: ["latin"], variable: "--font-plex", display: "swap" });
 
 export const metadata: Metadata = {
-  title: 'Resa Swastyani — Web Developer & Software Engineer',
+  title: 'Resa Swastyani · Web Developer & Software Engineer',
   description: 'Portofolio profesional Resa Swastyani, Wisudawati Terbaik IPK 3.94 dari STMIK El Rahma Yogyakarta. Fullstack Developer spesialisasi Next.js, Laravel, Python, dan Machine Learning. Berpengalaman di berbagai proyek nyata dengan tingkat error ~0%.',
   keywords: [
     'Resa Swastyani',
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
   authors: [{ name: 'Resa Swastyani', url: 'mailto:resaarrazy@gmail.com' }],
   creator: 'Resa Swastyani',
   openGraph: {
-    title: 'Resa Swastyani — Web Developer & Software Engineer',
+    title: 'Resa Swastyani · Web Developer & Software Engineer',
     description: 'Portofolio profesional Resa Swastyani. Fullstack Developer spesialisasi Next.js, Laravel, Python & Machine Learning. Wisudawati Terbaik IPK 3.94/4.00.',
     type: 'website',
     url: 'https://resaswastyani.com',
@@ -44,7 +44,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Resa Swastyani — Web Developer & Software Engineer',
+    title: 'Resa Swastyani · Web Developer & Software Engineer',
     description: 'Portofolio profesional Resa Swastyani. Fullstack Developer spesialisasi Next.js, Laravel, Python & Machine Learning.',
     creator: '@resaswastyani',
   },

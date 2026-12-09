@@ -21,7 +21,7 @@ const PUBLICATIONS = [
   {
     title: "Perbandingan Algoritma Klasifikasi K-NN dengan Variasi Jarak, Naive Bayes, Logistic Regression, dan Decision Tree untuk Prediksi Kelulusan Mahasiswa",
     authors: ["Resa Swastyani", "Herdiesel Santoso"],
-    journal: "JATI — Jurnal Mahasiswa Teknik Informatika",
+    journal: "JATI: Jurnal Mahasiswa Teknik Informatika",
     year: "2025",
     meta: "Vol. 9 No. 4, hlm. 7057–7064",
     doi: "10.36040/jati.v9i4.14255",
@@ -77,7 +77,7 @@ export default function PortfolioPage() {
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault()
     if (!email) return
-    const subject = encodeURIComponent("Collaboration Inquiry — Portfolio")
+    const subject = encodeURIComponent("Collaboration Inquiry: Portfolio")
     const body = encodeURIComponent(`Halo Resa,\n\nSaya tertarik untuk berkolaborasi.\n\nEmail saya: ${email}\n\nSalam,`)
     window.location.href = `mailto:resaarrazy@gmail.com?subject=${subject}&body=${body}`
     setSubmitted(true)
@@ -395,7 +395,7 @@ export default function PortfolioPage() {
                 url="/demo/sangu"
                 images={["/images/demo-sangu1.webp", "/images/demo-sangu2.webp", "/images/demo-sangu3.webp"]}
                 displayUrl="/demo/sangu"
-                title="Sangu — Tumbler & Bekal"
+                title="Sangu: Tumbler & Bekal"
                 desc="Konsep toko tumbler, kotak bekal, tas bekal, dan botol minum: pilih produk lewat dial putar, huruf raksasa dan bahan makanan melayang ikut berganti dengan animasi."
                 accentColor="#D9643A"
                 logoText="SANGU"
@@ -408,7 +408,7 @@ export default function PortfolioPage() {
                 url="/demo/lembar"
                 images={["/images/demo-lembar1.webp", "/images/demo-lembar2.webp", "/images/demo-lembar3.webp"]}
                 displayUrl="/demo/lembar"
-                title="Lembar — Toko Buku"
+                title="Lembar: Toko Buku"
                 desc="Konsep toko buku dengan rak interaktif: tarik buku dari rak, sampul terbuka 3D, warna latar mengikuti sampul, plus daftar bab dan pembaca sampel."
                 accentColor="#3B5BA9"
                 logoText="LEMBAR"
@@ -421,7 +421,7 @@ export default function PortfolioPage() {
                 url="/demo/seduh"
                 images={["/images/demo-seduh1.webp", "/images/demo-seduh2.webp", "/images/demo-seduh3.webp"]}
                 displayUrl="/demo/seduh"
-                title="Seduh — Kopi Drip Bag Nusantara"
+                title="Seduh: Kopi Drip Bag Nusantara"
                 desc="Konsep toko kopi drip bag dari 12 daerah: sachet berserakan dan melayang, klik untuk mendekat, balik untuk melihat profil rasa dan cara seduh."
                 accentColor="#B5651D"
                 logoText="SEDUH"
@@ -442,6 +442,31 @@ export default function PortfolioPage() {
             <LiveWebsiteEmbed
               prevLabel={t.galleryPrev}
               nextLabel={t.galleryNext}
+              url="https://azycoffe.vercel.app"
+              images={[
+                "/images/azycoffee1.webp",
+                "/images/azycoffee2.webp",
+                "/images/azycoffee3.webp",
+                "/images/azycoffee4.webp",
+                "/images/azycoffee5.webp",
+                "/images/azycoffee6.webp",
+                "/images/azycoffee7.webp",
+                "/images/azycoffee8.webp",
+                "/images/azycoffee9.webp",
+                "/images/azycoffee10.webp",
+                "/images/azycoffee11.webp",
+                "/images/azycoffee12.webp",
+              ]}
+              displayUrl="azycoffe.vercel.app"
+              title="AzyCoffee: Sistem Pemesanan Kafe"
+              desc="Sistem pemesanan kafe (Next.js + Postgres): pesan lewat QR di meja atau take away, foto menu asli dengan pilihan Ice/Hot, POS dengan struk thermal, papan pesanan live, laporan cetak/Excel/PDF, serta akses berbasis peran."
+              accentColor="#b5703f"
+              logoText="AZY"
+              delay={0}
+            />
+            <LiveWebsiteEmbed
+              prevLabel={t.galleryPrev}
+              nextLabel={t.galleryNext}
               url="https://kasirapp-theta.vercel.app/login"
               images={[
                 "/images/kasira1.webp",
@@ -458,11 +483,11 @@ export default function PortfolioPage() {
                 "/images/kasira12.webp",
               ]}
               displayUrl="kasirapp-theta.vercel.app"
-              title="KASIRA — Point of Sale"
+              title="KASIRA: Point of Sale"
               desc="Aplikasi kasir toko streetwear (Next.js + Postgres): scan barcode/QR lewat kamera, bayar tunai/QRIS/debit, cetak struk thermal 80mm, dashboard penjualan, stok dan label barcode, serta akses berbasis peran."
               accentColor="#e8471c"
               logoText="KASIRA"
-              delay={0}
+              delay={80}
             />
             <LiveWebsiteEmbed
               prevLabel={t.galleryPrev}
@@ -474,7 +499,7 @@ export default function PortfolioPage() {
               desc="Sistem manajemen internal PT Pandawa Amerta Packindo, produsen kemasan plastik fleksibel, terintegrasi dengan Accurate, PAP AI Analisis, Altius, dan Fingerspot, dengan login aman berproteksi reCAPTCHA."
               accentColor="#0284c7"
               logoText="PAP"
-              delay={80}
+              delay={160}
             />
             <LiveWebsiteEmbed
               prevLabel={t.galleryPrev}
@@ -492,7 +517,7 @@ export default function PortfolioPage() {
               desc="Pencatatan meteran air dengan pengiriman tagihan otomatis dan notifikasi pengingat via WhatsApp API."
               accentColor="#0ea5e9"
               logoText="AIR"
-              delay={160}
+              delay={0}
             />
             <LiveWebsiteEmbed
               prevLabel={t.galleryPrev}
@@ -500,11 +525,11 @@ export default function PortfolioPage() {
               url="https://absensi.pandawaamerta.co.id/login"
               images={["/images/absensi-pap1.webp", "/images/absensi-pap2.webp"]}
               displayUrl="absensi.pandawaamerta.co.id"
-              title="PAP Attendance — Sistem Absensi"
+              title="PAP Attendance: Sistem Absensi"
               desc="Absensi karyawan PT Pandawa Amerta Packindo: check-in/check-out dengan verifikasi foto wajah, validasi radius lokasi kantor, dan akses berbasis peran."
               accentColor="#0e7490"
               logoText="ABSEN"
-              delay={0}
+              delay={80}
             />
             <LiveWebsiteEmbed
               prevLabel={t.galleryPrev}
@@ -512,11 +537,11 @@ export default function PortfolioPage() {
               url="https://sonindografika.com/"
               images={["/images/limaplastik1.webp", "/images/limaplastik2.webp", "/images/limaplastik3.webp"]}
               displayUrl="sonindografika.com"
-              title="Lima Plastik — Company Profile"
+              title="Lima Plastik: Company Profile"
               desc="Website produsen kantong plastik HD & PP di Jabodetabek, dengan rak plastik interaktif yang bisa disentuh dan ditarik, katalog produk, dan alur pemesanan via WhatsApp."
               accentColor="#7c5cff"
               logoText="LIMA"
-              delay={80}
+              delay={160}
             />
             <LiveWebsiteEmbed
               prevLabel={t.galleryPrev}
@@ -524,11 +549,11 @@ export default function PortfolioPage() {
               url="https://queenswallets.vercel.app/login"
               images={["/images/queenswallets1.webp", "/images/queenswallets2.webp", "/images/queenswallets3.webp"]}
               displayUrl="queenswallets.vercel.app"
-              title="Mellow — Personal Life Planner"
+              title="Mellow: Personal Life Planner"
               desc="Aplikasi ruang pribadi untuk mengatur keuangan, ibadah, jadwal, pengingat, dan target impian (tabungan maupun pencapaian) dengan kartu bertema animasi."
               accentColor="#db2777"
               logoText="M"
-              delay={160}
+              delay={0}
             />
             <LiveWebsiteEmbed
               prevLabel={t.galleryPrev}
@@ -540,7 +565,7 @@ export default function PortfolioPage() {
               desc="Marketplace jual-beli dengan 18 kategori, pencarian, pembuatan listing, pesan ke penjual, dan pembayaran Buy Now lewat Stripe Checkout."
               accentColor="#2563eb"
               logoText="SHOP"
-              delay={0}
+              delay={80}
             />
             <LiveWebsiteEmbed
               prevLabel={t.galleryPrev}
@@ -552,21 +577,21 @@ export default function PortfolioPage() {
               desc="Game tic-tac-toe dua pemain dalam satu layar dengan 5 tema (Classic, Space, Pets, Snacks, Fire & Ice) dan skor yang tersimpan di perangkat. Dibangun dengan Next.js."
               accentColor="#65a30d"
               logoText="XO"
-              delay={80}
+              delay={160}
             />
             <LocalVideoEmbed
               src="/video/egg.mp4"
               poster="/video/posters/egg.webp"
               title="Smart Egg Incubator"
               desc="Inkubator telur otomatis berbasis IoT untuk pemantauan suhu dan kelembaban real-time. Proyek kampus 2024."
-              delay={160}
+              delay={0}
             />
             <LocalVideoEmbed
               src="/video/Maharani.mp4"
               poster="/video/posters/Maharani.webp"
               title="Maharani Transport App"
               desc="Demonstrasi platform penyewaan mobil Maharani Transport dengan sistem pemesanan via WhatsApp."
-              delay={0}
+              delay={80}
             />
             <LiveWebsiteEmbed
               prevLabel={t.galleryPrev}
@@ -577,7 +602,7 @@ export default function PortfolioPage() {
               desc="Prediksi kelulusan mahasiswa menggunakan KNN, Decision Tree & Naïve Bayes dengan visualisasi Streamlit."
               accentColor="#ff4b4b"
               logoText="PRED"
-              delay={80}
+              delay={160}
             />
             {/* Foto pelatihan ditaruh paling akhir */}
             <ProjectCard
@@ -589,7 +614,7 @@ export default function PortfolioPage() {
               desc="Materi pelatihan AI untuk guru-guru MGMP Bahasa Inggris Kabupaten Sleman. Dirancang dan dipresentasikan oleh Resa."
               link="#"
               images={["/images/plt1-1.webp", "/images/plt1-2.webp"]}
-              delay={160}
+              delay={0}
             />
           </div>
         </div>
@@ -732,7 +757,7 @@ export default function PortfolioPage() {
                   </div>
                   <div className="flex-1">
                     <div className="text-[11px] text-black/30 dark:text-white/30 tracking-widest uppercase mb-1">2018 – 2021</div>
-                    <h3 className="text-lg font-light mb-1">MIPA — Matematika Ilmu Pengetahuan Alam</h3>
+                    <h3 className="text-lg font-light mb-1">MIPA (Matematika Ilmu Pengetahuan Alam)</h3>
                     <p className="text-sm text-black/40 dark:text-white/40">SMA Negeri 5 Surakarta</p>
                   </div>
                 </div>
@@ -746,7 +771,7 @@ export default function PortfolioPage() {
                   <div className="flex-1">
                     <div className="text-[11px] text-black/30 dark:text-white/30 tracking-widest uppercase mb-1">2023 – 2024</div>
                     <h3 className="text-lg font-light mb-1">Ketua Umum HIMATIKA</h3>
-                    <p className="text-sm text-black/40 dark:text-white/40">Himpunan Mahasiswa Informatika — STMIK El Rahma</p>
+                    <p className="text-sm text-black/40 dark:text-white/40">Himpunan Mahasiswa Informatika, STMIK El Rahma</p>
                     <p className="text-sm text-black/35 dark:text-white/35 leading-relaxed mt-2">Memimpin organisasi mahasiswa dengan program kerja lintas divisi dan kegiatan nasional.</p>
                   </div>
                 </div>
@@ -758,11 +783,11 @@ export default function PortfolioPage() {
                 <div className="text-xs text-black/30 dark:text-white/30 tracking-widest uppercase mb-6">Sertifikasi & Prestasi</div>
                 <div className="space-y-4">
                   {[
-                    { icon: "🏅", title: "MTCNA — MikroTik Certified Network Associate", sub: "MikroTik · 2025", highlight: true },
+                    { icon: "🏅", title: "MTCNA (MikroTik Certified Network Associate)", sub: "MikroTik · 2025", highlight: true },
                     { icon: "💻", title: "HackerRank Software Engineer", sub: "HackerRank · 2025", highlight: true },
                     { icon: "🔬", title: "Penelitian Prediksi Kelulusan ML (KNN, DT, NB)", sub: "STMIK El Rahma · 2025", highlight: false },
                     { icon: "🤖", title: "Pemateri Pelatihan AI untuk Guru Sleman", sub: "LPPM STMIK El Rahma · 2024", highlight: false },
-                    { icon: "📡", title: "IoT Raspberry Pi Pico — Inkubator Telur Otomatis", sub: "Proyek Kampus · 2024", highlight: false },
+                    { icon: "📡", title: "IoT Raspberry Pi Pico: Inkubator Telur Otomatis", sub: "Proyek Kampus · 2024", highlight: false },
                   ].map((cert, i) => (
                     <div
                       key={i}

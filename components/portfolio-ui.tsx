@@ -288,7 +288,7 @@ function BrowserBar({ label, href, accent, onPreview, previewLabel }: { label: s
         <button
           type="button"
           onClick={onPreview}
-          aria-label={`${previewLabel} — ${label}`}
+          aria-label={`${previewLabel}: ${label}`}
           className="flex-1 h-7 rounded-full flex items-center justify-center gap-1.5 px-3 min-w-0 bg-black/[0.05] dark:bg-white/[0.06] hover:bg-black/[0.09] dark:hover:bg-white/[0.11] transition-colors"
         >
           <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke={accent ?? "currentColor"} strokeWidth="2" className="shrink-0"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" /><circle cx="12" cy="12" r="3" /></svg>
@@ -380,7 +380,7 @@ function PreviewLightbox({ images, title, url, start = 0, onClose }: { images: s
         </div>
 
         <div className="relative rounded-xl overflow-hidden bg-black/40 aspect-[16/10]">
-          <img key={images[idx]} src={images[idx]} alt={`${title} — ${idx + 1}/${n}`} className="absolute inset-0 w-full h-full object-contain animate-in fade-in duration-300" />
+          <img key={images[idx]} src={images[idx]} alt={`${title} (${idx + 1}/${n})`} className="absolute inset-0 w-full h-full object-contain animate-in fade-in duration-300" />
           {n > 1 && (
             <>
               <button type="button" onClick={() => go(-1)} aria-label={t.galleryPrev}
@@ -447,7 +447,7 @@ function Gallery({ images, title, prevLabel, nextLabel, onOpen }: { images: stri
           <img
             key={img}
             src={img}
-            alt={`${title} — ${i + 1}/${images.length}`}
+            alt={`${title} (${i + 1}/${images.length})`}
             loading="lazy"
             decoding="async"
             draggable={false}

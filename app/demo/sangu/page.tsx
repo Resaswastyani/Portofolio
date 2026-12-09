@@ -2,7 +2,7 @@ import type { Metadata } from "next"
 import { SanguDemo } from "@/components/demos/sangu"
 
 export const metadata: Metadata = {
-  title: "Sangu — Tumbler & Bekal (Demo konsep) · Resa Swastyani",
+  title: "Sangu: Tumbler & Bekal (Demo konsep) · Resa Swastyani",
   description: "Demo interaktif toko tumbler, kotak bekal, tas bekal, dan botol minum dengan pemilih produk berbentuk dial.",
   robots: { index: false },
 }

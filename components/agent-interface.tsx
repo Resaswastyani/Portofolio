@@ -27,11 +27,11 @@ const ALL_REVIEW_LINES: { type: "comment"|"approve"|"change"|"code"; text: strin
   { type: "code",    text: 'const ctx = await memory.load(task.id)' },
   { type: "comment", text: "Should we cache this per agent run?", author: "analyst-agent" },
   { type: "code",    text: 'return researcher.execute(task, ctx)' },
-  { type: "approve", text: "LGTM — memory scope looks correct", author: "monitor-agent" },
+  { type: "approve", text: "LGTM, memory scope looks correct", author: "monitor-agent" },
   { type: "code",    text: 'export const run = async (task) => {' },
   { type: "change",  text: "Consider adding retry logic here", author: "executor-agent" },
   { type: "code",    text: '  const plan = await planner.run(goal)' },
-  { type: "approve", text: "Approved — ship it", author: "orchestrator" },
+  { type: "approve", text: "Approved, ship it", author: "orchestrator" },
   { type: "code",    text: '  await ctx.memory.save(result)' },
   { type: "comment", text: "Add error boundary here", author: "monitor-agent" },
   { type: "code",    text: 'return { status: "done", result }' },
@@ -342,7 +342,7 @@ function ReviewLine({ item, delay }: { item: typeof ALL_REVIEW_LINES[0]; delay: 
       {iconCfg.icon}
       <div>
         <span style={{ fontSize: 9, color: iconCfg.color, fontFamily: "monospace" }}>{item.text}</span>
-        {item.author && <span style={{ fontSize: 8, color: "rgba(0,0,0,0.3)", marginLeft: 5, fontFamily: "monospace" }}>— {item.author}</span>}
+        {item.author && <span style={{ fontSize: 8, color: "rgba(0,0,0,0.3)", marginLeft: 5, fontFamily: "monospace" }}>· {item.author}</span>}
       </div>
     </div>
   )
@@ -484,7 +484,7 @@ export function AgentInterface({ revealDelay = 0 }: { revealDelay?: number }) {
           <span style={{
             position: "absolute", left: "50%", transform: "translateX(-50%)",
             fontSize: 10, letterSpacing: "0.18em", color: "rgba(0,0,0,0.28)", fontFamily: "monospace",
-          }}>agentic / platform — main</span>
+          }}>agentic / platform · main</span>
           <div style={{ marginLeft: "auto", display: "flex", alignItems: "center", gap: 8 }}>
             <LiveDot />
             <span style={{ fontSize: 8, color: "rgba(40,167,69,0.8)", letterSpacing: "0.16em", fontFamily: "monospace" }}>ALL SYSTEMS OPERATIONAL</span>
@@ -505,7 +505,7 @@ export function AgentInterface({ revealDelay = 0 }: { revealDelay?: number }) {
                 <span style={{ fontSize: 7.5, letterSpacing: "0.14em", textTransform: "uppercase", color: "rgba(0,0,0,0.32)", fontFamily: "monospace" }}>{m.label}</span>
               </div>
               <div style={{ fontSize: 20, fontWeight: 700, color: "#111", lineHeight: 1, marginBottom: 5, fontFamily: "monospace" }}>
-                {mounted ? <Counter to={m.val} /> : "—"}
+                {mounted ? <Counter to={m.val} /> : "0"}
               </div>
               {mounted && m.graph}
             </div>
@@ -582,7 +582,7 @@ export function AgentInterface({ revealDelay = 0 }: { revealDelay?: number }) {
           <div style={{ display: "flex", flexDirection: "column", gap: 5, height: "100%", overflow: "hidden", ...anim(210) }}>
             <div style={{ display: "flex", alignItems: "center", gap: 5, padding: "0 2px", flexShrink: 0 }}>
               <Eye style={{ width: 10, height: 10, color: "rgba(0,0,0,0.38)" }} />
-              <span style={{ fontSize: 8.5, letterSpacing: "0.13em", textTransform: "uppercase", color: "rgba(0,0,0,0.38)", fontFamily: "monospace" }}>Code Review — #{ALL_PRS[reviewFileIdx % ALL_PRS.length].id}</span>
+              <span style={{ fontSize: 8.5, letterSpacing: "0.13em", textTransform: "uppercase", color: "rgba(0,0,0,0.38)", fontFamily: "monospace" }}>Code Review · #{ALL_PRS[reviewFileIdx % ALL_PRS.length].id}</span>
             </div>
             <div style={{ ...panel, flex: 1, padding: "9px 10px", overflow: "hidden", display: "flex", flexDirection: "column" }}>
               {/* Header — fixed */}

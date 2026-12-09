@@ -302,7 +302,7 @@ function SpineButton({ s, active, onClick }: { s: Full; active: boolean; onClick
       type="button"
       data-id={s.id}
       onClick={onClick}
-      title={`${s.title} — ${s.author}`}
+      title={`${s.title} · ${s.author}`}
       aria-label={`${s.title} oleh ${s.author}`}
       aria-pressed={active}
       className="group relative shrink-0 rounded-t-[3px] transition-transform duration-300 ease-out hover:-translate-y-3 focus-visible:-translate-y-3"

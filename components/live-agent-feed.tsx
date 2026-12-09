@@ -18,7 +18,7 @@ const TASKS = [
   "Drafting 23 cold emails from CRM",
   "Parsing inbound invoices → DB",
   "Monitoring uptime across 8 regions",
-  "Refactoring auth module — 3 files",
+  "Refactoring auth module (3 files)",
   "Analyzing user churn signals",
   "Syncing Notion docs with Linear",
   "Tagging 1,200 support tickets",
@@ -81,7 +81,7 @@ const SEED_ROWS: AgentRow[] = [
   { id: "D4E5F6", name: "executor-3b1c",   task: "Running integration test suite",       region: "eu-west",    status: STATUSES[0], progress: 67, elapsed: "7m 48s", key: 1 },
   { id: "G7H8I9", name: "researcher-2c8f", task: "Scraping competitor pricing data",     region: "us-west",    status: STATUSES[3], progress: 18, elapsed: "1m 05s", key: 2 },
   { id: "J0K1L2", name: "planner-5a3d",    task: "Syncing Notion docs with Linear",      region: "eu-central", status: STATUSES[0], progress: 55, elapsed: "5m 30s", key: 3 },
-  { id: "M3N4O5", name: "coder-8d1a",      task: "Refactoring auth module — 3 files",    region: "ap-south",   status: STATUSES[0], progress: 80, elapsed: "11m 22s", key: 4 },
+  { id: "M3N4O5", name: "coder-8d1a",      task: "Refactoring auth module (3 files)",    region: "ap-south",   status: STATUSES[0], progress: 80, elapsed: "11m 22s", key: 4 },
   { id: "P6Q7R8", name: "monitor-9d4e",    task: "Monitoring uptime across 8 regions",   region: "us-east",    status: STATUSES[4], progress: 99, elapsed: "14m 01s", key: 5 },
 ]
 
